@@ -12,7 +12,6 @@ st.set_page_config(
 )
 
 st.title("Huella ecológica en el Perú")
-st.caption("Huella ecológica per cápita departamental y por componentes · 2009-2016 · Fuente: MINAM (DGCIA)")
 
 st.markdown("""
 <style>
